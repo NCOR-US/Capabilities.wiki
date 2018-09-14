@@ -10,7 +10,7 @@ See below a list of objections that we wish to develop and respond to as we poli
 
 4. There are concerns about identifying the appropriate reference class for entities. Explanation: Since capabilities can fail to bring benefits to their bearers, it is not to the bearer of the capability that the benefit is owed, but to their appropriate reference class. Ex. Intelligence is a capability of humans, but a liability for depressives. So is 'human' or 'depressed human' the appropriate reference class for establishing whether or not sad John's intelligence is a capability or a liability?  
 
-5. Will this account update BFO or live alongside BFO? It clearly as implications for BFO Function, which makes it look like an update to BFO. 
+5. Will this account update BFO or live alongside BFO? It clearly has implications for BFO Function, which makes it look like an update to BFO. 
 
 **Broader Concerns**
 
